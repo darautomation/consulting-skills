@@ -1,6 +1,6 @@
 ---
 name: advisor-copilot
-description: Client-call and planning workflow for financial advisors, wealth managers, financial planners and family-office teams. Use to prepare a discovery or review meeting, turn a call transcript or Zoom notes into a client recap and a CRM note, build a first draft of a personal financial plan (goals, balance sheet, cashflow, three-bucket allocation, asset location), plan an annual service cadence, and run an annual review. Triggers: "prep my client meeting", "discovery call brief", "financial plan draft", "annual review", "client recap after the meeting", "what to discuss next meeting", "ЛФП", "финплан", "бриф перед встречей с клиентом", "годовое сопровождение", "разбор клиента".
+description: Client-call and planning workflow for financial advisors, wealth managers, financial planners and family-office teams. Use to prepare a discovery or review meeting, turn a call transcript or Zoom notes into a client recap and a CRM note, build a first draft of a personal financial plan (goals, balance sheet, cashflow, three-bucket allocation, asset location), plan an annual service cadence, and run an annual review. Trigger phrases include prep my client meeting; discovery call brief; financial plan draft; annual review; client recap after the meeting; what to discuss next meeting; ЛФП; финплан; бриф перед встречей с клиентом; годовое сопровождение; разбор клиента.
 ---
 
 # Advisor Copilot

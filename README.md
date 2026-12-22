@@ -63,6 +63,8 @@ Python 3.9+, standard library only. Secrets via environment variables.
 | `zoom_pull.py` | downloads cloud recordings, transcripts and AI Companion summaries (Zoom Server-to-Server OAuth) |
 | `guard_check.py` | pre-send checks: right person, no other clients' names, no placeholders, no AI-tell phrases, length |
 
+No Python? The folders `directory/call-copilot` and `directory/advisor-copilot` hold an instructions-only edition of both plugins (Markdown and JSON, no code). The same steps are written out in `references/procedures.md` and Claude runs them with its built-in tools. This is the edition submitted to the Claude plugin directory.
+
 ## Privacy
 
 Recording and AI processing may need client consent. Therapy, medical and legal niches get stricter defaults: no sensitive content in messengers, local Whisper recommended. See [privacy-consent.md](plugins/call-copilot/skills/call-copilot/references/privacy-consent.md). Never commit recordings or transcripts to git: the included `.gitignore` blocks common audio, video and transcript folders.
